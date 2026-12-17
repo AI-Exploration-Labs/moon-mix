@@ -1,0 +1,18 @@
+{
+  "description": "星夜调色铺 · 本地单机倒水解谜",
+  "projectname": "MoonMix",
+  "compileType": "game",
+  "appid": "touristappid",
+  "setting": {
+    "es6": true,
+    "urlCheck": true,
+    "minified": true,
+    "postcss": false
+  },
+  "packOptions": {
+    "ignore": [
+      { "type": "folder", "value": "tools" },
+      { "type": "file", "value": "README.md" }
+    ]
+  }
+}
